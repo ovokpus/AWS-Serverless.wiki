@@ -70,9 +70,9 @@ In package.json we specified that the application’s logs are sent to ../logs. 
 mkdir ../logs
 npm start
 # Output:
-[PM2] Applying action restartProcessId on app [hello_aws](ids: [ 0 ])
-[PM2] [hello_aws](0) ✓
-[PM2] Process successfully started
+# [PM2] Applying action restartProcessId on app [hello_aws](ids: [ 0 ])
+# [PM2] [hello_aws](0) ✓
+#[PM2] Process successfully started
 ┌────┬────────────┬───────┬──────┬───────────┬──────────┬──────────┐
 │ id │ name       │ mode  │ ↺    │ status    │ cpu      │ memory   │
 ├────┼────────────┼───────┼──────┼───────────┼──────────┼──────────┤
