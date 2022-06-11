@@ -1,1 +1,0 @@
-# A step by step practical template of deploying applications on AWS
